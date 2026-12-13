@@ -95,8 +95,8 @@ Save this as `app.py`, then run `pip install spaday-trees starlette uvicorn` and
 Installing this project registers the `trees` entry point with spaday. The equivalent explicit forms
 are `packages=[spaday_trees.package]` and `packages=["spaday_trees:package"]`.
 
-The integration pins `@pierre/trees` `1.0.0-beta.5`. Rename, drag-and-drop persistence, custom
-composition renderers, and SSR/hydration are intentionally deferred while its beta API settles.
+The integration pins `@pierre/trees` `1.3.0`. The Python wrapper accepts a list of paths.
+Streaming paths and loading folders on expansion are available in the upstream JavaScript API only.
 
 ## Testing
 

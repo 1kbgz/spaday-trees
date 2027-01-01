@@ -29,12 +29,12 @@ jobs:
           persist-credentials: false
 
       - name: Setup Python
-        uses: actions-ext/python/setup@fb98dab1f2c7df3a66fa52c2bdf5525ec28b2c4e
+        uses: actions-ext/python/setup@bf990e4d74d241214e633019febd122150d7d679
         with:
           version: "3.11"
 
       - name: Setup Node.js
-        uses: actions-ext/node/setup@a5bad9410656f6e9bc4f506269d33e827d0e8b58
+        uses: actions-ext/node/setup@90184f27636e3c5b8c420cdf97471ff7749166dc
         with:
           version: 22.x
         if: github.event_name == 'workflow_dispatch'
